@@ -19,8 +19,12 @@ def main():
     timestamp={} #dictionary to store latest Unix timestamp
     
     print("Method start")
-    while True:
-        timeTracker(process_time, timestamp)
+    try: 
+        while True:
+            timeTracker(process_time, timestamp)
+    except  KeyboardInterrupt:
+         print("Process interrupted by keyboard")
+    
     
 if __name__ == "__main__":
     main()
